@@ -4,21 +4,20 @@
 
 body {
   margin: 0;
-  background: #f5f7fb;
-  color: #17243b;
-  font: 16px/1.6 Arial, sans-serif;
+  background: #fff;
+  color: #222;
+  font: 16px/1.5 Arial, sans-serif;
 }
 
 .container {
-  width: min(100% - 32px, 1080px);
+  width: min(100% - 32px, 960px);
   margin: 0 auto;
 }
 
 .site-header,
 footer {
-  background: #17243b;
-  color: #fff;
-  padding: 18px 0;
+  background: #eee;
+  padding: 12px 0;
 }
 
 .header-content,
@@ -83,8 +82,7 @@ address a {
 
 article {
   overflow: hidden;
-  border: 1px solid #d5deeb;
-  border-radius: 8px;
+  border: 1px solid #ccc;
   background: #fff;
 }
 
@@ -94,7 +92,7 @@ article img {
   height: auto;
   aspect-ratio: 16 / 9;
   object-fit: contain;
-  background: #dce8f8;
+  background: #f3f3f3;
 }
 
 .card-content {
