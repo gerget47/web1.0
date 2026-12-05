@@ -1,0 +1,123 @@
+﻿* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f5f7fb;
+  color: #17243b;
+  font: 16px/1.6 Arial, sans-serif;
+}
+
+.container {
+  width: min(100% - 32px, 1080px);
+  margin: 0 auto;
+}
+
+.site-header,
+footer {
+  background: #17243b;
+  color: #fff;
+  padding: 18px 0;
+}
+
+.header-content,
+.footer-content,
+nav,
+address {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+}
+
+.header-content {
+  flex-direction: column;
+}
+
+.footer-content {
+  justify-content: space-between;
+}
+
+header a,
+footer a {
+  color: inherit;
+}
+
+.brand {
+  text-decoration: none;
+  font-weight: bold;
+}
+
+main {
+  padding: 32px 0;
+}
+
+section + section {
+  margin-top: 32px;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0 0 8px;
+  line-height: 1.25;
+}
+
+p {
+  margin: 0 0 8px;
+}
+
+address {
+  font-style: normal;
+}
+
+address a {
+  color: #214f91;
+}
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+}
+
+article {
+  overflow: hidden;
+  border: 1px solid #d5deeb;
+  border-radius: 8px;
+  background: #fff;
+}
+
+article img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  background: #dce8f8;
+}
+
+.card-content {
+  padding: 16px;
+}
+
+.card-content p {
+  margin: 0;
+}
+
+@media (min-width: 768px) {
+  .header-content {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .portfolio-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .portfolio-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
