@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Гергет-ФИТ231 — лабораторная №2</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body id="top">
+  <header class="site-header">
+    <div class="container header-content">
+      <a class="brand" href="#top">Игорь Гергет</a>
+      <button id="menu-button" type="button" aria-expanded="false" aria-controls="menu">Меню</button>
+      <nav id="menu" aria-label="Разделы страницы">
+        <div class="menu-links">
+          <a href="#about">О себе</a>
+          <a href="#skills">Навыки</a>
+          <a href="#portfolio">Работы</a>
+          <a href="#contacts">Контакты</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="about">
+      <h1>О себе</h1>
+      <p>Я учусь в Кемеровским Государственном университете, моя группа ФИТ-231, мечтая сдать веб-разработку</p>
+      <p>НЯняНЯняНЯняНЯняНЯ</p>
+    </section>
+
+    <section id="skills">
+      <h2>Навыки</h2>
+      <div class="skills-slider" aria-label="Карусель навыков">
+        <p id="skill">База HTML</p>
+        <button id="previous" type="button">Предыдущий</button>
+        <button id="next" type="button">Следующий</button>
+      </div>
+    </section>
+
+    <section id="portfolio">
+      <h2>Примеры работ</h2>
+      <div id="portfolio-grid" class="portfolio-grid"></div>
+      <p id="portfolio-error" role="status"></p>
+    </section>
+
+    <section id="contacts">
+      <h2>Контакты</h2>
+      <address>
+        <span>gerget.igor@gmail.com</span>
+        <span>+7 (996) 334-48-96</span>
+        <a href="https://vk.ru/gergetigrik">ВКонтакте</a>
+        <a href="https://t.me/gerget47">Telegram</a>
+      </address>
+      <button id="feedback-button" type="button">Написать мне</button>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-content">
+      <span>© 2026 Игорь Гергет</span>
+      <a href="#top">Наверх</a>
+    </div>
+  </footer>
+  <dialog id="feedback-dialog" aria-labelledby="feedback-title">
+    <div class="dialog-header">
+      <h2 id="feedback-title">Обратная связь</h2>
+      <button id="close-dialog" type="button" aria-label="Закрыть">×</button>
+    </div>
+    <form id="feedback-form" novalidate>
+      <label>Имя <input name="name" autocomplete="name" required></label>
+      <label>Почта <input name="email" type="email" autocomplete="email" required></label>
+      <label>Сообщение <textarea name="message" rows="4" required></textarea></label>
+      <button type="submit">Отправить</button>
+      <p id="feedback-status" role="status"></p>
+    </form>
+  </dialog>
+  <script src="js/jquery-3.7.1.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

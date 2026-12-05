@@ -1,0 +1,20 @@
+[
+  {
+    "title": "Страница-визитка",
+    "description": "Учебная страница с кратким рассказом о себе и контактами",
+    "image": "images/profile.png",
+    "alt": "Скриншот страницы-визитки"
+  },
+  {
+    "title": "TG - bot",
+    "description": "Телеграмм бот для парсинга информации с кинопоиска",
+    "image": "images/tg-bot.png",
+    "alt": "Скриншот Telegram-бота"
+  },
+  {
+    "title": "Кот Бася",
+    "description": "Котость",
+    "image": "images/cat.png",
+    "alt": "Кот Бася"
+  }
+]
